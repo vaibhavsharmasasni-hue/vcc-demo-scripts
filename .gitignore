@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Voice Engine (large ML models)
+voice_engine/
+*.onnx
+*.bin
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Databases
+*.db
+*.db-wal
+*.db-shm
